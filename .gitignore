@@ -1,0 +1,9 @@
+# Fichiers de compilation NetBeans
+/build/
+/dist/
+# Paramètres locaux NetBeans (propres à chaque ordinateur)
+/nbproject/private/
+# Fichiers compilés
+*.class
+# macOS
+.DS_Store
